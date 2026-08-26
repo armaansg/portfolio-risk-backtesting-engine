@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+data/cache/
+reports/
+# Real brokerage exports stay local — only fixtures are committed
+data/private/
+.DS_Store
